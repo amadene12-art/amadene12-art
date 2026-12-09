@@ -15,5 +15,5 @@ Focused on backend development and web technologies. Currently building personal
 
 ### Stack
 
-**Languages:** `Python, `, `JavaScript`, `C`
+**Languages:** `Python`, `JavaScript`, `C`
 **Tools & Web:** `Git`, `HTML5`, `CSS3`
