@@ -1,32 +1,19 @@
-# 👋 Hi, I'm Ivan Bakaldin
+# Ivan Bakaldin
 
-Frontend Developer (HTML, CSS, JavaScript) | UI/UX enthusiast | Applied Informatics student
+Software Developer · Applied Informatics student
+[Telegram](https://t.me/Limefours) · [Email](mailto:amadene12@gmail.com)
 
----
+### About
 
-## 🚀 Projects
+Focused on backend development and web technologies. Currently building personal projects and looking for internship opportunities.
 
-### 🔐 CipherCalc
+### Projects
 
-Web app for classical encryption algorithms
+**[CipherCalc](https://github.com/amadene12-art/ciphercalc)** — Web application for classical encryption algorythms.
+* Implements Caesar, Vigenère, Polybius and Atbash ciphers with Latin and Cyrillic support.
+* Features interactive brute-force decryption and client-side state handling
 
-* Caesar, Vigenère, Polybius, Atbash
-* Supports Latin & Cyrillic
-* Interactive UI (bruteforce, toast, modal)
+### Stack
 
-https://github.com/amadene12-art/ciphercalc
-
----
-
-## 🛠 Tech Stack
-
-* HTML5
-* CSS3
-* JavaScript (Vanilla JS)
-
----
-
-## 📫 Contact
-
-* Telegram: @Limefours
-* Email: amadene12@gmail.com
+**Languages:** `Python, `, `JavaScript`, `C`
+**Tools & Web:** `Git`, `HTML5`, `CSS3`
